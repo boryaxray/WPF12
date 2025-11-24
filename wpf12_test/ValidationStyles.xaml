@@ -1,0 +1,71 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Стиль для текстовых полей с валидацией -->
+    <Style x:Key="ValidatedTextBox" TargetType="TextBox">
+        <Setter Property="Margin" Value="0,5,0,0"/>
+        <Setter Property="Padding" Value="8"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="BorderBrush" Value="#FFABADB3"/>
+        <Setter Property="Background" Value="White"/>
+        <Style.Triggers>
+            <Trigger Property="Validation.HasError" Value="True">
+                <Setter Property="Background" Value="#FFFFF0F0"/>
+                <Setter Property="BorderBrush" Value="Red"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <!-- Стиль для DatePicker с валидацией -->
+    <Style x:Key="ValidatedDatePicker" TargetType="DatePicker">
+        <Setter Property="Margin" Value="0,5,0,0"/>
+        <Style.Triggers>
+            <Trigger Property="Validation.HasError" Value="True">
+                <Setter Property="Background" Value="#FFFFF0F0"/>
+                <Setter Property="BorderBrush" Value="Red"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <!-- Стиль для PasswordBox -->
+    <Style x:Key="ValidatedPasswordBox" TargetType="PasswordBox">
+        <Setter Property="Margin" Value="0,5,0,0"/>
+        <Setter Property="Padding" Value="8"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="BorderBrush" Value="#FFABADB3"/>
+        <Setter Property="Background" Value="White"/>
+    </Style>
+
+    <!-- Стиль для текста ошибки -->
+    <Style x:Key="ErrorTextStyle" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="Red"/>
+        <Setter Property="FontSize" Value="11"/>
+        <Setter Property="Margin" Value="0,2,0,0"/>
+        <Setter Property="TextWrapping" Value="Wrap"/>
+    </Style>
+
+    <!-- Стиль для подсказок пароля -->
+    <Style x:Key="PasswordHintStyle" TargetType="TextBlock">
+        <Setter Property="FontSize" Value="10"/>
+        <Setter Property="Margin" Value="0,1,0,0"/>
+    </Style>
+
+    <!-- Стиль для кнопки -->
+    <Style x:Key="PrimaryButton" TargetType="Button">
+        <Setter Property="Padding" Value="25,10"/>
+        <Setter Property="Background" Value="#FF0078D4"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <Style x:Key="SecondaryButton" TargetType="Button">
+        <Setter Property="Padding" Value="25,10"/>
+        <Setter Property="Background" Value="LightGray"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+
+</ResourceDictionary>
